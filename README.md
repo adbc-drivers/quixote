@@ -5,12 +5,9 @@
 
 ## Where can I find the ADBC driver for Quixote?
 
-**The ADBC Driver for Quixote is maintained by Kenn Software, Inc..**
+**The ADBC Driver for Quixote is maintained by Kenn Software, Inc.**
 
 This repo is used by the [ADBC Driver Foundry](https://adbc-drivers.org) to build Quixote's ADBC driver and make it installable with [dbc](https://docs.columnar.tech/dbc).
-
-> [!NOTE]
-> Only prerelease versions of the driver are currently available, so you must use `--pre` with dbc 0.2.0 or newer to install the driver.
 
 ---
 

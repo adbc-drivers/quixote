@@ -8,6 +8,7 @@ manylinux = "manylinux_2_28"
 lang = "script"
 toolchain = "cpp"
 
+
 [checks]
 disable-driver-entrypoint-check = true
 additional-exported-symbols = ["QuixoteAdbcDriverInit"]
