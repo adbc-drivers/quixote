@@ -12,6 +12,10 @@ targets=(quixote_adbc_shared)
 case "$mode" in
   test)
     config=Debug
+    # Match Quixote's Windows test preset for the allocation failure tests.
+    if [[ "$platform" == windows ]]; then
+      config=RelWithDebInfo
+    fi
     testing=ON
     targets+=(adbc_test adbc_alloc_test adbc_dlopen_test)
     ;;
