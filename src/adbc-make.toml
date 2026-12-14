@@ -3,11 +3,11 @@
 
 driver = "quixote"
 manylinux = "manylinux_2_28"
+macos-deployment-target = "15.0"
 
 [lang]
 lang = "script"
 toolchain = "cpp"
-
 
 [checks]
 disable-driver-entrypoint-check = true

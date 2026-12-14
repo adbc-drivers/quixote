@@ -26,10 +26,7 @@ esac
 options=(-G Ninja)
 case "$platform" in
   linux) library=libquixote_adbc.so ;;
-  macos)
-    export MACOSX_DEPLOYMENT_TARGET=15.0
-    library=libquixote_adbc.dylib
-    ;;
+  macos) library=libquixote_adbc.dylib ;;
   windows)
     library=quixote_adbc.dll
     case "$arch" in
