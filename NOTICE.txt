@@ -1,0 +1,2 @@
+ADBC Driver for Quixote
+Copyright 2026 Kenn Software, Inc.

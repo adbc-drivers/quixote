@@ -1,0 +1,6 @@
+# Copyright (c) 2026 ADBC Drivers Contributors
+# SPDX-License-Identifier: MIT
+
+[submodule "src/quixote"]
+	path = src/quixote
+	url = https://github.com/kenn-io/quixote

@@ -1,0 +1,10 @@
+# Copyright (c) 2026 ADBC Drivers Contributors
+# SPDX-License-Identifier: MIT
+
+driver = "quixote"
+license-header = """
+Copyright (c) 2026 ADBC Drivers Contributors
+SPDX-License-Identifier: MIT"""
+
+[lang.script.validation]
+configs = [{ service_name = "", vendor_version = "0.4" }]

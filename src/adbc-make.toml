@@ -1,0 +1,13 @@
+# Copyright (c) 2026 ADBC Drivers Contributors
+# SPDX-License-Identifier: MIT
+
+driver = "quixote"
+manylinux = "manylinux_2_28"
+
+[lang]
+lang = "script"
+toolchain = "cpp"
+
+[checks]
+disable-driver-entrypoint-check = true
+additional-exported-symbols = ["QuixoteAdbcDriverInit"]
