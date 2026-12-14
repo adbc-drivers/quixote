@@ -6,5 +6,8 @@ license-header = """
 Copyright (c) 2026 ADBC Drivers Contributors
 SPDX-License-Identifier: MIT"""
 
+[lang.script]
+exclude-platforms = ["linux_arm64", "windows_arm64"]
+
 [lang.script.validation]
-configs = [{ service_name = "", vendor_version = "0.4" }]
+configs = [{ service_name = "", vendor_version = "latest" }]

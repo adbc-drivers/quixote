@@ -3,6 +3,7 @@
 
 driver = "quixote"
 manylinux = "manylinux_2_28"
+macos-deployment-target = "15.0"
 
 [lang]
 lang = "script"
@@ -11,3 +12,6 @@ toolchain = "cpp"
 [checks]
 disable-driver-entrypoint-check = true
 additional-exported-symbols = ["QuixoteAdbcDriverInit"]
+
+[additional-runtime-dependencies]
+windows = ["MSVCP140_1.DLL", "MSVCP140_ATOMIC_WAIT.DLL"]

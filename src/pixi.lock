@@ -55,7 +55,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.14-9_cp314.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
-      - pypi: git+https://github.com/adbc-drivers/dev#c1e00a42bc9e1ddadd46f55c73e5ff4879cdc555
+      - pypi: git+https://github.com/adbc-drivers/dev?rev=beae144a300177c0f5af872b8ce87d405bef9a45#beae144a300177c0f5af872b8ce87d405bef9a45
       - pypi: git+https://github.com/adbc-drivers/validation#f52b8ce6564ae7948aace14e0e19360430063dbf
       - pypi: https://files.pythonhosted.org/packages/0d/3e/da0560077b09e964a42c9e4ec735610aaf24e8f010aa46d33c3ef62760e1/duckdb-2.0.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/2b/2c/1759a417eae4d90c390737eccf1098033779f2a8d6d8952d2f208cd236fd/adbc_driver_manager-1.13.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
@@ -112,7 +112,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.14-9_cp314.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
-      - pypi: git+https://github.com/adbc-drivers/dev#c1e00a42bc9e1ddadd46f55c73e5ff4879cdc555
+      - pypi: git+https://github.com/adbc-drivers/dev?rev=beae144a300177c0f5af872b8ce87d405bef9a45#beae144a300177c0f5af872b8ce87d405bef9a45
       - pypi: git+https://github.com/adbc-drivers/validation#f52b8ce6564ae7948aace14e0e19360430063dbf
       - pypi: https://files.pythonhosted.org/packages/07/dd/5363a6103751fa0ac644c0db1875b495e3297b9f15fa04fe5ce4cf2da1ed/adbc_driver_manager-1.13.0-cp314-cp314-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/2c/d2/65e72713f60b02d93798f012faedf364e9cbc5e6b7ef123392872f779dfe/duckdb-2.0.1-cp312-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl
@@ -164,7 +164,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/readline-8.3-hf868849_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/tk-8.6.13-hbeba79b_4.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/zstd-1.6.0-hc9dc16f_0.conda
-      - pypi: git+https://github.com/adbc-drivers/dev#c1e00a42bc9e1ddadd46f55c73e5ff4879cdc555
+      - pypi: git+https://github.com/adbc-drivers/dev?rev=beae144a300177c0f5af872b8ce87d405bef9a45#beae144a300177c0f5af872b8ce87d405bef9a45
       - pypi: git+https://github.com/adbc-drivers/validation#f52b8ce6564ae7948aace14e0e19360430063dbf
       - pypi: https://files.pythonhosted.org/packages/27/18/6adcb65a7ed3ba3a815f832f3fade3de9891f6e8c4cd7f9d6d7ee8e565eb/whenever-0.11.0-cp314-cp314-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl
@@ -218,7 +218,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/zstd-1.6.0-h49982e4_0.conda
-      - pypi: git+https://github.com/adbc-drivers/dev#c1e00a42bc9e1ddadd46f55c73e5ff4879cdc555
+      - pypi: git+https://github.com/adbc-drivers/dev?rev=beae144a300177c0f5af872b8ce87d405bef9a45#beae144a300177c0f5af872b8ce87d405bef9a45
       - pypi: git+https://github.com/adbc-drivers/validation#f52b8ce6564ae7948aace14e0e19360430063dbf
       - pypi: https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1c/18/2cd453cc2e282d465e9c9b60834d6ca17601dc08e2d402751cb40af92356/pyarrow-26.0.1-cp314-cp314-win_amd64.whl
@@ -274,7 +274,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/win-arm64/vc14_runtime-14.52.37029-h4411fb7_46.conda
       - conda: https://conda.anaconda.org/conda-forge/win-arm64/vcomp14-14.52.37029-hfab8c92_46.conda
       - conda: https://conda.anaconda.org/conda-forge/win-arm64/zstd-1.6.0-h9fc97b2_0.conda
-      - pypi: git+https://github.com/adbc-drivers/dev#c1e00a42bc9e1ddadd46f55c73e5ff4879cdc555
+      - pypi: git+https://github.com/adbc-drivers/dev?rev=beae144a300177c0f5af872b8ce87d405bef9a45#beae144a300177c0f5af872b8ce87d405bef9a45
       - pypi: https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/30/d1/e53f93d1c9aa896c5ac3519fe96f159a04b7f2c141ffe44c5791014ea0ac/platformdirs-4.14.10-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl
@@ -1568,7 +1568,7 @@ packages:
     - zstd >=1.6.0,<1.7.0a0
   size: 339016
   timestamp: 1795494311058
-- pypi: git+https://github.com/adbc-drivers/dev#c1e00a42bc9e1ddadd46f55c73e5ff4879cdc555
+- pypi: git+https://github.com/adbc-drivers/dev?rev=beae144a300177c0f5af872b8ce87d405bef9a45#beae144a300177c0f5af872b8ce87d405bef9a45
   name: adbc-drivers-dev
   version: '0.1'
   requires_dist:

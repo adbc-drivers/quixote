@@ -12,6 +12,10 @@ targets=(quixote_adbc_shared)
 case "$mode" in
   test)
     config=Debug
+    # Match Quixote's Windows test preset for the allocation failure tests.
+    if [[ "$platform" == windows ]]; then
+      config=RelWithDebInfo
+    fi
     testing=ON
     targets+=(adbc_test adbc_alloc_test adbc_dlopen_test)
     ;;
@@ -22,10 +26,7 @@ esac
 options=(-G Ninja)
 case "$platform" in
   linux) library=libquixote_adbc.so ;;
-  macos)
-    export MACOSX_DEPLOYMENT_TARGET=15.0
-    library=libquixote_adbc.dylib
-    ;;
+  macos) library=libquixote_adbc.dylib ;;
   windows)
     library=quixote_adbc.dll
     case "$arch" in
