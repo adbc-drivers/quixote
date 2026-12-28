@@ -17,7 +17,7 @@ case "$mode" in
       config=RelWithDebInfo
     fi
     testing=ON
-    targets+=(adbc_test adbc_alloc_test adbc_dlopen_test)
+    targets+=(adbc_test adbc_alloc_test stack_depth_test adbc_dlopen_test)
     ;;
   release) config=Release; testing=OFF ;;
   *) exit 2 ;;
