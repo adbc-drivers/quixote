@@ -24,12 +24,17 @@ Most likely, you want to contribute to the upstream driver at
 https://github.com/kenn-io/quixote/tree/main/src/adbc.  This repository only holds
 build and test scripts for the ADBC Driver Foundry.
 
-You can invoke the build script used by CI:
+For the Linux example below, install Git, a C/C++ toolchain, and
+[Pixi](https://pixi.sh/).  The build script uses Pixi to fetch CMake and Ninja.
+
+From the repository root, initialize the Quixote submodule and run the same
+build script as CI:
 
 ```shell
+$ git submodule update --init --recursive
 $ cd src/
 # ./ci/scripts/build.sh <test|release> <linux|macos|windows> <amd64|arm64>
-# For example, this makes a debug build:
+# Build the optimized driver and test binaries for Linux on x86-64:
 $ ./ci/scripts/build.sh test linux amd64
 ```
 
@@ -79,12 +84,3 @@ When writing the pull request description:
   in the last example above.
 - Make sure the description ends with `Closes #NNN`, `Fixes #NNN`, or
   similar, so that the issue will be linked to your pull request.
-
-## Temporary private upstream checkout
-
-Until Quixote is public, use your GitHub SSH key locally:
-
-```shell
-git config submodule.src/quixote.url git@github.com:kenn-io/quixote.git
-git submodule update --init
-```
