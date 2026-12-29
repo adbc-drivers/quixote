@@ -16,6 +16,11 @@ case "$mode" in
     if [[ "$platform" == windows ]]; then
       config=RelWithDebInfo
     fi
+    # stack_depth needs a nesting depth to fit on a small stack, which
+    # unoptimized frames on macOS arm64 do not.
+    if [[ "$platform" == macos ]]; then
+      config=RelWithDebInfo
+    fi
     testing=ON
     targets+=(adbc_test adbc_alloc_test stack_depth_test adbc_dlopen_test)
     ;;
