@@ -11,16 +11,9 @@ dir="build/ci-$mode-$platform-$arch"
 targets=(quixote_adbc_shared)
 case "$mode" in
   test)
-    config=Debug
-    # Match Quixote's Windows test preset for the allocation failure tests.
-    if [[ "$platform" == windows ]]; then
-      config=RelWithDebInfo
-    fi
-    # stack_depth needs a nesting depth to fit on a small stack, which
-    # unoptimized frames on macOS arm64 do not.
-    if [[ "$platform" == macos ]]; then
-      config=RelWithDebInfo
-    fi
+    # Quixote's CI tests optimized builds. stack_depth checks that some nesting
+    # depths fit on a small stack, which unoptimized frames do not.
+    config=Release
     testing=ON
     targets+=(adbc_test adbc_alloc_test stack_depth_test adbc_dlopen_test)
     ;;
