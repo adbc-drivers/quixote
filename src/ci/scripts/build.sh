@@ -15,7 +15,7 @@ case "$mode" in
     # depths fit on a small stack, which unoptimized frames do not.
     config=Release
     testing=ON
-    targets+=(adbc_test adbc_alloc_test stack_depth_test adbc_dlopen_test)
+    targets+=(adbc_test adbc_alloc_test stack_depth_test adbc_dlopen_test adbc_sancho_test)
     ;;
   release) config=Release; testing=OFF ;;
   *) exit 2 ;;
